@@ -1,9 +1,5 @@
 # Mangrobot Web Dashboard
 
-<p align="center">
-  <img src="Picture/LOGO3.png" width="140" alt="Mangrobot logo" />
-</p>
-
 <h3 align="center">Real-time monitoring and control dashboard for a mangrove restoration robot</h3>
 
 <p align="center">
