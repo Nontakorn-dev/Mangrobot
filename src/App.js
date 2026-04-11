@@ -4,8 +4,8 @@ import { GoogleMap, useJsApiLoader, MarkerF } from '@react-google-maps/api';
 import CooldownButton from './CooldownButton';
 
 // --- ⚠️ ตั้งค่าที่นี่ ---
-const ESP32_IP_ADDRESS = "172.20.10.2"; // 👈 แก้ไขเป็น IP ของ ESP32
-const Maps_API_KEY = "AIzaSyD4ZuA9WoHKsa-O5C0FC90XWKfvskYph74"; // 👈 วาง API Key ของคุณที่นี่
+const ESP32_IP_ADDRESS = ""; // 👈 แก้ไขเป็น IP ของ ESP32
+const Maps_API_KEY = ""; // 👈 วาง API Key ของคุณที่นี่
 
 // --- โค้ดสำหรับ Dashboard (เหมือนเดิม) ---
 const App = () => {

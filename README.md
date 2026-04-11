@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>Gold Medal — KMITL National Science Day Competition</strong><br />
-  <strong>Silver Medal — SMTE Project Competition</strong>
+  <strong>🥇Gold Medal — KMITL National Science Day Competition</strong><br />
+  <strong>🥈Silver Medal — SMTE Project Competition</strong>
 </p>
 
 ---
@@ -267,7 +267,3 @@ This project received:
 - **Silver Medal — SMTE Project Competition**
 
 ---
-
-## License
-
-No license file is currently included in this repository. Add a license before publishing the project publicly.
